@@ -9,18 +9,21 @@ This wiki serves as a collaborative documentation space for artificial intellige
 ## Quick Navigation
 
 ### Core Topics
+
 - [[Agentic AI Architecture]] - Building autonomous AI agents
 - [[Machine Learning Fundamentals]] - Core ML concepts and techniques
 - [[Production AI Systems]] - Deployment patterns and best practices
 - [[AI Safety and Governance]] - Guardrails, compliance, and risk management
 
 ### Practical Guides
+
 - [[Getting Started with Agentic AI]] - Your first agent system
 - [[Multi‐Agent Orchestration]] - Coordinating multiple AI agents
 - [[RAG-Implementation-Guide]] - Retrieval-Augmented Generation patterns
 - [[Model Selection and Routing]] - Choosing and routing across models
 
 ### Domain Applications
+
 - [[AI for Financial Trading]] - Algorithmic trading and risk management
 - [[AI in Security Operations]] - Threat detection and incident response
 - [[Enterprise Data AI]] - Data quality, governance, and operations
@@ -46,17 +49,21 @@ Check out our curated [Resources](https://github.com/ghantakiran/ai-learnings/bl
 ## Key Concepts
 
 ### Agentic AI
+
 **Autonomous AI systems** that can perceive, reason, plan, and act to achieve goals. Key components:
+
 - **Perception**: Input processing and environment sensing
 - **Reasoning**: Planning, decision-making, and problem decomposition
 - **Memory**: Short-term context and long-term knowledge
 - **Action**: Tool use and external system integration
 
 ### Architecture Patterns
+
 - **Single-Agent**: Tool-augmented LLM, Planner-Executor, Evaluator-Optimizer
 - **Multi-Agent**: Orchestrator-Worker, Specialist Teams, Cyclic Workflows
 
 ### Production Best Practices
+
 - Safety guardrails and human-in-the-loop
 - Cost optimization through model routing
 - Comprehensive observability and tracing
@@ -67,6 +74,7 @@ Check out our curated [Resources](https://github.com/ghantakiran/ai-learnings/bl
 ## Contributing
 
 This is a community-driven knowledge base:
+
 1. **Edit Pages**: Click "Edit" on any page to contribute
 2. **Create New Pages**: Add [[New Page Name]] links and create the pages
 3. **Share Insights**: Document patterns, lessons learned, and best practices
@@ -79,12 +87,11 @@ This is a community-driven knowledge base:
 **Maintained by**: Kiran Reddy
 
 **Focus Areas**:
+
 - AI/ML systems architecture
 - Agentic AI and autonomous systems
 - Financial trading and risk management
 - Enterprise AI deployment
-
-**Experience**: Technology and financial services industry
 
 ---
 
