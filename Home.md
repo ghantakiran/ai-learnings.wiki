@@ -16,13 +16,13 @@ This wiki serves as a collaborative documentation space for artificial intellige
 
 ### Practical Guides
 - [[Getting Started with Agentic AI]] - Your first agent system
-- [[Multi-Agent Orchestration]] - Coordinating multiple AI agents
-- [[RAG Implementation Guide]] - Retrieval-Augmented Generation patterns
+- [[Multi‐Agent Orchestration]] - Coordinating multiple AI agents
+- [[RAG-Implementation-Guide]] - Retrieval-Augmented Generation patterns
 - [[Model Selection and Routing]] - Choosing and routing across models
 
 ### Domain Applications
 - [[AI for Financial Trading]] - Algorithmic trading and risk management
-- [[AI in Security Operations]] - Threat detection and incident response  
+- [[AI in Security Operations]] - Threat detection and incident response
 - [[Enterprise Data AI]] - Data quality, governance, and operations
 
 ---
@@ -30,12 +30,15 @@ This wiki serves as a collaborative documentation space for artificial intellige
 ## Featured Content
 
 ### Latest Blog Posts
+
 Explore in-depth articles on our [Blog](https://ghantakiran.github.io/ai-learnings/blog/):
+
 - [Agentic AI: Architecture, Best Practices, and How to Use It Across Models](https://github.com/ghantakiran/ai-learnings/blob/main/blog/Agentic-AI-Architecture-Best-Practices.md)
 - [Claude Agent Skills Guide](https://github.com/ghantakiran/ai-learnings/blob/main/blog/Claude-Agent-Skills-Guide.md)
 - [MDLC Governance Guide](https://github.com/ghantakiran/ai-learnings/blob/main/blog/MDLC-Governance-Guide.md)
 
 ### Resources
+
 Check out our curated [Resources](https://github.com/ghantakiran/ai-learnings/blob/main/RESOURCES.md) for tools, frameworks, and references.
 
 ---
@@ -45,7 +48,7 @@ Check out our curated [Resources](https://github.com/ghantakiran/ai-learnings/bl
 ### Agentic AI
 **Autonomous AI systems** that can perceive, reason, plan, and act to achieve goals. Key components:
 - **Perception**: Input processing and environment sensing
-- **Reasoning**: Planning, decision-making, and problem decomposition  
+- **Reasoning**: Planning, decision-making, and problem decomposition
 - **Memory**: Short-term context and long-term knowledge
 - **Action**: Tool use and external system integration
 
@@ -64,7 +67,7 @@ Check out our curated [Resources](https://github.com/ghantakiran/ai-learnings/bl
 ## Contributing
 
 This is a community-driven knowledge base:
-1. **Edit Pages**: Click "Edit" on any page to contribute
+1. **Edit Pages**: Click \"Edit\" on any page to contribute
 2. **Create New Pages**: Add [[New Page Name]] links and create the pages
 3. **Share Insights**: Document patterns, lessons learned, and best practices
 4. **Ask Questions**: Use GitHub Issues for discussions
@@ -77,7 +80,7 @@ This is a community-driven knowledge base:
 
 **Focus Areas**:
 - AI/ML systems architecture
-- Agentic AI and autonomous systems  
+- Agentic AI and autonomous systems
 - Financial trading and risk management
 - Enterprise AI deployment
 
@@ -93,4 +96,4 @@ This is a community-driven knowledge base:
 
 ---
 
-*Last Updated: February 2026*
+**Last Updated**: February 2026
