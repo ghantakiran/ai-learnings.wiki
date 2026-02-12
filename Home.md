@@ -36,6 +36,7 @@ This wiki serves as a collaborative documentation space for artificial intellige
 
 Explore in-depth articles on our [Blog](https://ghantakiran.github.io/ai-learnings/blog/):
 
+- [Model Context Protocol (MCP): Complete Guide to Architecture, Clients, Servers & Best Practices](https://github.com/ghantakiran/ai-learnings/blob/main/blog/Model-Context-Protocol-MCP-Guide.md)
 - [Agentic AI: Architecture, Best Practices, and How to Use It Across Models](https://github.com/ghantakiran/ai-learnings/blob/main/blog/Agentic-AI-Architecture-Best-Practices.md)
 - [Claude Agent Skills Guide](https://github.com/ghantakiran/ai-learnings/blob/main/blog/Claude-Agent-Skills-Guide.md)
 - [MDLC Governance Guide](https://github.com/ghantakiran/ai-learnings/blob/main/blog/MDLC-Governance-Guide.md)
