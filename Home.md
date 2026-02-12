@@ -67,7 +67,7 @@ Check out our curated [Resources](https://github.com/ghantakiran/ai-learnings/bl
 ## Contributing
 
 This is a community-driven knowledge base:
-1. **Edit Pages**: Click \"Edit\" on any page to contribute
+1. **Edit Pages**: Click "Edit" on any page to contribute
 2. **Create New Pages**: Add [[New Page Name]] links and create the pages
 3. **Share Insights**: Document patterns, lessons learned, and best practices
 4. **Ask Questions**: Use GitHub Issues for discussions
@@ -84,7 +84,7 @@ This is a community-driven knowledge base:
 - Financial trading and risk management
 - Enterprise AI deployment
 
-**Experience**: JP Morgan Chase, Bank of America, and other leading institutions
+**Experience**: Technology and financial services industry
 
 ---
 
